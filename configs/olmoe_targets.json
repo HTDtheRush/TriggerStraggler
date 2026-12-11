@@ -1,0 +1,8 @@
+{
+  "model_family": "olmoe",
+  "num_experts": 64,
+  "top_k": 8,
+  "ep": 4,
+  "target_experts": [0, 1, 2, 3, 4, 5, 6, 7],
+  "notes": "Target-set size equals top-k; concrete indices follow contiguous EP mapping."
+}

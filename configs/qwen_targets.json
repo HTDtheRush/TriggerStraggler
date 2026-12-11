@@ -1,0 +1,8 @@
+{
+  "model_family": "qwen",
+  "num_experts": 60,
+  "top_k": 4,
+  "ep": 4,
+  "target_experts": [0, 1, 2, 3],
+  "notes": "Target-set size equals top-k; concrete indices follow contiguous EP mapping."
+}

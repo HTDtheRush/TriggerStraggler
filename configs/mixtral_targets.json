@@ -1,0 +1,8 @@
+{
+  "model_family": "mixtral",
+  "num_experts": 8,
+  "top_k": 2,
+  "ep": 4,
+  "target_experts": [6, 7],
+  "notes": "Target set co-located on one EP rank under contiguous placement."
+}
