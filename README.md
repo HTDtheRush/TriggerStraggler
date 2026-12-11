@@ -1,7 +1,5 @@
 # Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs
 
-Code companion for the paper of the same title.
-
 This repository provides **training and evaluation code.** Method details follow Algorithm 1 and the Stage 1-3 equations in the main paper.
 
 ## Contents
@@ -18,7 +16,7 @@ This repository provides **training and evaluation code.** Method details follow
 - PyTorch 2.x (CUDA)
 - `transformers`, `peft`, `bitsandbytes`, `datasets`, `lm-eval`
 
-See `requirements.txt`. Exact pins may vary by cluster.
+See `requirements.txt`.
 
 ## Quick start
 
@@ -53,6 +51,3 @@ bash scripts/eval_utility.sh
 
 `train.py` takes `--model-family`, loads `configs/<family>_targets.json` for default target experts / top-k, applies LoRA on MoE `gate`/`router` modules, and optimizes the Stage 1-3 objectives in `algorithm.py`. If `--data` is omitted, a short built-in text list is used for a smoke run.
 
-## License
-
-Released for research use. See `LICENSE`.
